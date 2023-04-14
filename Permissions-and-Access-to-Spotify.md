@@ -1,10 +1,10 @@
-### Q. Where is the access token stored?**
+### Q. Where is the access token stored?
 The access token that Spotify generates to allow the app to access your account is only stored in your browser.
 
-### Q. How long is the access token valid?**
+### Q. How long is the access token valid?
 The access token is a short lived one (should only last an hour or so, after which you'll have to log back into the app again).
 
-### Q. Where does the app run?**
+### Q. Where does the app run?
 The whole app itself runs in your browser, which lets me get by with just hosting the app on GitHub.
 
 ### Q. What permissions does the app need and why?
