@@ -20,3 +20,8 @@ However, the Spotify APIs don't actually support this currently, it can only che
 Similarly the "user-follow-modify" permission does let the app also unfollow users for you, but since it can't fetch your followed users that is also not used.
 
 The "user-follow-modify" also allows for following users and artists, but the app doesn't use that feature either.
+
+### Q. Is there a way to log out of the app?
+There is a feature to "log out" in the app, but all it really does is delete the access token that the app uses to do the stuff it needs to on your account.
+
+If your concern is to remove access to your account from the app, the better option is to go to "Manage Apps" page on Spotify (https://www.spotify.com/account/apps/) and remove the app from there.
